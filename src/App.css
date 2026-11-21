@@ -1,0 +1,18 @@
+.App{
+    background-color: rgba(0, 0, 0, 0.815);
+}
+.movie-card{
+    background-color: rgb(24, 23, 23) !important;
+}
+/* Dsktop */
+.movie-image{
+    height: 350px;
+    width: 100%;
+    object-fit: contain;
+}
+/* Mobile */
+@media (max-width: 576px) {
+    .movie-image {
+        height: 290px;
+    }
+}
