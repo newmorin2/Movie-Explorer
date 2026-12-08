@@ -35,6 +35,7 @@ function MovieList(){
     },[])
 
     async function fetchSpecific(id) {
+        alert('Scroll to bottom to view details')
         try{
         const response = await fetch(`https://api.tvmaze.com/shows/${id}`)
         if(!response.ok){
@@ -65,8 +66,8 @@ function MovieList(){
                 className="form-control mb-3" 
                 />
 
-                <form className="form-control mb-3">
-                    <select value={dropdown} onChange={(event)=>setDropdown(event.target.value)}>
+                <form className="mb-3">
+                    <select value={dropdown} className="form-select" onChange={(event)=>setDropdown(event.target.value)}>
                         <option value="All">All</option>
                         <option value="Drama">Drama</option>
                         <option value="Comedy">Comedy</option>
